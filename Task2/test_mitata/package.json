@@ -1,0 +1,16 @@
+{
+  "name": "test_mitata",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "bench": "node --expose-gc benchmark.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "mitata": "^1.0.34"
+  }
+}

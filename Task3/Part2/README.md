@@ -1,3 +1,5 @@
+# https://rzhevskyrobotics.github.io/itmo_js_webpack_test/ 
+
 # Задача
 
 А. Измените исходный код так чтобы информация в заголовке обновлялась каждую секунду
